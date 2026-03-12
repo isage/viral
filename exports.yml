@@ -1,0 +1,18 @@
+viral:
+  attributes: 0
+  version:
+    major: 1
+    minor: 0
+  main:
+    start: module_start
+    stop: module_stop
+  libraries:
+    viral:
+      syscall: true
+      functions:
+        - libviral_start
+        - libviral_stop
+        - libviral_device_connected
+        - libviral_send_pulses
+        - libviral_send_nec
+        - libviral_read_data
